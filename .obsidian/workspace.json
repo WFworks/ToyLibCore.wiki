@@ -194,8 +194,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5b8bbb45b5aa4180",
+  "active": "4603a59bf06f0429",
   "lastOpenFiles": [
+    "リファレンス/Renderer.md",
+    "リファレンス",
+    "ToyLib動作要件について.md",
+    "Renderer設定ファイルの仕様(Renderer_Settings.json)",
+    "スケールガイド.md",
+    "ToyLib-概要・開発方針.md",
+    "ToyLib-コーディング規約.md",
+    "ToyLib-×-C---初級者向け-ToDoリスト案（全30項目）.md",
+    "無題のフォルダ",
     "Home.md",
     "ToyLibCore_Subtree_Guide.md"
   ]
