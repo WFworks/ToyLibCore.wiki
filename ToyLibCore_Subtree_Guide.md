@@ -54,8 +54,6 @@ git status
 ## .gitconfig に追加（必要に応じて）
 ```
 [alias]
-
-    stpull = subtree pull --prefix=ToyLibCore toylibcore main --squash
-
-    stpush = subtree push --prefix=ToyLibCore toylibcore main
+    stpull = subtree pull --prefix=ToyLibCore toylibcore main --squash
+    stpush = subtree push --prefix=ToyLibCore toylibcore main
 ```
