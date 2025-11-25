@@ -53,5 +53,9 @@ git status
 
 ## .gitconfig に追加（必要に応じて）
 ```
-https://github.com/WFworks/ToyLibCore
+[alias]
+
+    stpull = subtree pull --prefix=ToyLibCore toylibcore main --squash
+
+    stpush = subtree push --prefix=ToyLibCore toylibcore main
 ```
