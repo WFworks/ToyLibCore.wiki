@@ -50,3 +50,8 @@ git status
 | `subtree add` | 最初だけ | ToyLibCoreを取り込む |
 | `subtree pull` | メンテナ | 本家ToyLibCoreの更新をToyGameに反映 |
 | `subtree push` | メンテナ | ToyGameで編集したToyLibCoreを本家に反映 |
+
+## .gitconfig に追加（必要に応じて）
+```
+https://github.com/WFworks/ToyLibCore
+```
