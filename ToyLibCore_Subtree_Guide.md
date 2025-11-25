@@ -1,4 +1,4 @@
-# 📘 ToyLibCore Subtree 運用ガイド（最小版）
+# 📘 ToyLibCore Subtree 運用ガイド
 
 ## 🚀 初回セットアップ（subtree 作成）
 
