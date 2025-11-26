@@ -11,14 +11,10 @@
             "id": "5b8bbb45b5aa4180",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ToyLibCore_Subtree_Guide.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "ToyLibCore_Subtree_Guide"
+              "title": "新規タブ"
             }
           }
         ]
@@ -194,7 +190,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5b8bbb45b5aa4180",
+  "active": "4603a59bf06f0429",
   "lastOpenFiles": [
     "gitconfig 1",
     "gitconfig",
