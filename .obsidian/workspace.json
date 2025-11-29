@@ -11,10 +11,14 @@
             "id": "5b8bbb45b5aa4180",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "ToyLib_CodingStyle.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "ToyLib_CodingStyle"
             }
           }
         ]
@@ -190,19 +194,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4603a59bf06f0429",
+  "active": "5b8bbb45b5aa4180",
   "lastOpenFiles": [
+    "ToyLib-×-C---初級者向け-ToDoリスト案（全30項目）.md",
+    "ToyLib-コーディング規約.md",
+    "ToyLib_CodingStyle.md",
+    "ToyLib動作要件について.md",
+    "ToyLib-概要・開発方針.md",
+    "リファレンス/Renderer.md",
+    "ToyLibCore_Subtree_Guide.md",
     "gitconfig 1",
     "gitconfig",
     "スケールガイド.md",
-    "ToyLibCore_Subtree_Guide.md",
-    "リファレンス/Renderer.md",
     "リファレンス",
-    "ToyLib動作要件について.md",
     "Renderer設定ファイルの仕様(Renderer_Settings.json)",
-    "ToyLib-概要・開発方針.md",
-    "ToyLib-コーディング規約.md",
-    "ToyLib-×-C---初級者向け-ToDoリスト案（全30項目）.md",
     "無題のフォルダ",
     "Home.md"
   ]
