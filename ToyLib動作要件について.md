@@ -19,6 +19,7 @@
 - CMake 3.15 以上
 - GCC または Clang
 - pkg-config
+- vcpkg
 - VSCode（C++拡張機能）
 
 #### macOS
@@ -31,42 +32,37 @@
 #### 概要
 - OpenGL 4.1以降(各OSで利用可能なもの)
 - GLEW
-- SDL2
+- SDL3
+- SDL3_image
+- SDL3_ttf
+- OpenAL-Soft
+- MPG123
 - Assimp
 
 ### 必須ライブラリのインストール
-#### Windows（vcpkg でインストール）
+#### Windows / Linux（vcpkg でインストール）
 ```
 # 基本ライブラリ
-vcpkg install sdl2:x64-windows
-vcpkg install sdl2-ttf:x64-windows
+vcpkg install sdl3:x64-windows
+vcpkg install sdl2-image[jpeg,png]:x64-windows
+vcpkg install sdl3-ttf:x64-windows
 vcpkg install glew:x64-windows
 vcpkg install assimp:x64-windows
-
-# JPEG対応のSDL_image
 vcpkg install libjpeg-turbo:x64-windows
-vcpkg install sdl2-image[jpeg-turbo]:x64-windows
-
-# MP3対応のSDL2_mixer
 vcpkg install mpg123:x64-windows
-vcpkg install sdl2-mixer[mpg123]:x64-windows
 
 ```
-- JPEG形式のテクスチャを扱うためには、SDL2_imageのインストール時にlibjpeg-turboを有効化する必要があります。
- 
-#### Linux（apt 例）
-```
-sudo apt install libsdl2-dev libsdl2-image-dev libsdl2-ttf-dev libsdl2-mixer-dev libglew-dev libassimp-dev
-```
+-
+
 
 #### macOS（Homebrew 例）
 ```
-brew install sdl2 sdl2_image sdl2_ttf sdl2_mixer glew assimp
+brew install sdl3 sdl3_image sdl3_ttf openal-soft glew assimp
 ```
 
 ### 実行要件
 - OpenGL 4.1 以上が動作する GPU ドライバ
-- SDL2 対応環境
+- SDL3 対応環境
 
 ### 注意事項
 - Windows では DLL がビルド後に `build/` または `build/Debug/` にコピーされます
