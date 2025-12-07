@@ -62,7 +62,6 @@ cd ~/Repos/vcpkg
   sdl3 \
   sdl3-image[jpeg,png] \
   sdl3-ttf \
-  glew \
   assimp \
   openal-soft \
   fmt \
@@ -109,7 +108,6 @@ elseif(UNIX AND NOT APPLE)
         ${SDL3_INCLUDE_DIRS}
         ${SDL3_IMAGE_INCLUDE_DIRS}
         ${SDL3_TTF_INCLUDE_DIRS}
-        ${GLEW_INCLUDE_DIRS}
         ${ASSIMP_INCLUDE_DIRS}
         ${OPENAL_INCLUDE_DIR}
         ${MPG123_INCLUDE_DIR}
@@ -121,7 +119,6 @@ elseif(UNIX AND NOT APPLE)
         SDL3::SDL3
         SDL3_image::SDL3_image
         SDL3_ttf::SDL3_ttf
-        GLEW::GLEW
         assimp::assimp
         OpenAL::OpenAL   # or ${OPENAL_LIBRARY}
         fmt::fmt

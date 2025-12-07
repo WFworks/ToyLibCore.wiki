@@ -23,7 +23,6 @@ vcpkg install ^
   sdl3:x64-windows ^
   sdl3-image[libjpeg-turbo]:x64-windows ^
   sdl3-ttf:x64-windows ^
-  glew:x64-windows ^
   assimp:x64-windows ^
   openal-soft:x64-windows ^
   fmt:x64-windows ^
@@ -48,7 +47,6 @@ elseif (WIN32)
     find_package(SDL3 CONFIG REQUIRED)
     find_package(SDL3_image CONFIG REQUIRED)
     find_package(SDL3_ttf CONFIG REQUIRED)
-    find_package(GLEW REQUIRED)
     find_package(assimp CONFIG REQUIRED)
     find_package(OpenAL CONFIG REQUIRED)
     find_package(fmt CONFIG REQUIRED)
@@ -62,7 +60,6 @@ elseif (WIN32)
         SDL3_ttf::SDL3_ttf
         SDL3_mixer::SDL3_mixer
 
-        GLEW::GLEW
         assimp::assimp
         OpenAL::OpenAL
         fmt::fmt
