@@ -31,7 +31,6 @@
 ### 必須ライブラリ
 #### 概要
 - OpenGL 4.1以降(各OSで利用可能なもの)
-- GLEW
 - SDL3
 - SDL3_image
 - SDL3_ttf
@@ -46,7 +45,6 @@
 vcpkg install sdl3:x64-windows
 vcpkg install sdl2-image[jpeg,png]:x64-windows
 vcpkg install sdl3-ttf:x64-windows
-vcpkg install glew:x64-windows
 vcpkg install assimp:x64-windows
 vcpkg install libjpeg-turbo:x64-windows
 vcpkg install mpg123:x64-windows
@@ -57,7 +55,7 @@ vcpkg install mpg123:x64-windows
 
 #### macOS（Homebrew 例）
 ```
-brew install sdl3 sdl3_image sdl3_ttf openal-soft glew assimp
+brew install sdl3 sdl3_image sdl3_ttf openal-soft assimp
 ```
 
 ### 実行要件

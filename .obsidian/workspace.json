@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VCPKG環境の構築について(Linux).md",
+                "file": "ToyLib動作要件について.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "VCPKG環境の構築について(Linux)"
+              "title": "ToyLib動作要件について"
             }
           }
         ],
@@ -253,9 +253,9 @@
   },
   "active": "6df6d248a4e8b66c",
   "lastOpenFiles": [
-    "スケールガイド.md",
     "VCPKG環境の構築について(Windows).md",
     "VCPKG環境の構築について(Linux).md",
+    "スケールガイド.md",
     "ToyLib動作要件について.md",
     "作業中/ToyLib Namespace Migration – Target Header List.md",
     "ToyLib_CodingStyle.md",
