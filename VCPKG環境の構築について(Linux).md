@@ -22,6 +22,9 @@ sudo apt install -y \
   libdbus-1-dev \
   libudev-dev
 
+# SDL3のインストールに必要
+sudo apt install autoconf autoconf-archive automake libtool
+
 # vcpkg の libsystemd ビルドで必要になることがある
 sudo apt install -y python3-venv
 
