@@ -11,15 +11,13 @@
             "id": "585f93f306c9698c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "bases",
               "state": {
-                "file": "ToyLib_CodingStyle.md",
-                "mode": "source",
-                "source": true,
-                "backlinks": false
+                "file": "無題のファイル 1.base",
+                "viewName": "Table"
               },
-              "icon": "lucide-file",
-              "title": "ToyLib_CodingStyle"
+              "icon": "lucide-table",
+              "title": "無題のファイル 1"
             }
           }
         ]
@@ -95,7 +93,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "ToyLib_CodingStyle.md",
+                "file": "無題のファイル 1.base",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -105,7 +103,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "ToyLib_CodingStyleへのバックリンク"
+              "title": "無題のファイル 1へのバックリンク"
             }
           },
           {
@@ -114,12 +112,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "ToyLib_CodingStyle.md",
+                "file": "無題のファイル 1.base",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "ToyLib_CodingStyleからのアウトゴーイングリンク"
+              "title": "無題のファイル 1からのアウトゴーイングリンク"
             }
           },
           {
@@ -157,13 +155,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "ToyLib_CodingStyle.md",
+                "file": "無題のファイル 1.base",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "ToyLib_CodingStyleのアウトライン"
+              "title": "無題のファイル 1のアウトライン"
             }
           },
           {
@@ -197,9 +195,11 @@
   },
   "active": "585f93f306c9698c",
   "lastOpenFiles": [
+    "無題のファイル.base",
+    "無題のファイル 1.base",
+    "ToyLib_CodingStyle.md",
     "ToyKit_Actor_Lifecycle_Rules.md",
     "ToyLib-概要・開発方針.md",
-    "ToyLib_CodingStyle.md",
     "ToyKit_Scene_GameFlow_Design.md",
     "無題のファイル.md",
     "ToyLib動作要件について.md",
