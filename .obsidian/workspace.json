@@ -14,8 +14,9 @@
               "type": "markdown",
               "state": {
                 "file": "ToyLib_CodingStyle.md",
-                "mode": "preview",
-                "source": true
+                "mode": "source",
+                "source": true,
+                "backlinks": false
               },
               "icon": "lucide-file",
               "title": "ToyLib_CodingStyle"
@@ -194,7 +195,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0dc9b12cf2a4b0a5",
+  "active": "585f93f306c9698c",
   "lastOpenFiles": [
     "ToyKit_Actor_Lifecycle_Rules.md",
     "ToyLib-概要・開発方針.md",
