@@ -20,7 +20,8 @@ sudo apt install -y \
   libasound2-dev \
   libpulse-dev \
   libdbus-1-dev \
-  libudev-dev
+  libudev-dev \
+  libgl-dev
 
 # SDL3のインストールに必要
 sudo apt install autoconf autoconf-archive automake libtool

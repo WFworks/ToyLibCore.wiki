@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ToyLib動作要件について.md",
+                "file": "VCPKG環境の構築について(Linux).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ToyLib動作要件について"
+              "title": "VCPKG環境の構築について(Linux)"
             }
           }
         ]
@@ -194,8 +194,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4603a59bf06f0429",
+  "active": "585f93f306c9698c",
   "lastOpenFiles": [
+    "ToyLib動作要件について.md",
     "無題のファイル 1.base",
     "無題のファイル.base",
     "無題のファイル.md",
@@ -203,7 +204,6 @@
     "ToyKit_Actor_Lifecycle_Rules.md",
     "ToyLib-概要・開発方針.md",
     "ToyKit_Scene_GameFlow_Design.md",
-    "ToyLib動作要件について.md",
     "リファレンス/Renderer.md",
     "VCPKG環境の構築について(Windows).md",
     "VCPKG環境の構築について(Linux).md",
