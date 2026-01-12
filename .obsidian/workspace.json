@@ -11,13 +11,14 @@
             "id": "585f93f306c9698c",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "無題のファイル 1.base",
-                "viewName": "Table"
+                "file": "ToyLib動作要件について.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-table",
-              "title": "無題のファイル 1"
+              "icon": "lucide-file",
+              "title": "ToyLib動作要件について"
             }
           }
         ]
@@ -93,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "無題のファイル 1.base",
+                "file": "ToyLib動作要件について.md",
                 "collapseAll": true,
                 "extraContext": true,
                 "sortOrder": "alphabetical",
@@ -103,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "無題のファイル 1へのバックリンク"
+              "title": "ToyLib動作要件についてへのバックリンク"
             }
           },
           {
@@ -112,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "無題のファイル 1.base",
+                "file": "ToyLib動作要件について.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "無題のファイル 1からのアウトゴーイングリンク"
+              "title": "ToyLib動作要件についてからのアウトゴーイングリンク"
             }
           },
           {
@@ -155,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "無題のファイル 1.base",
+                "file": "ToyLib動作要件について.md",
                 "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "無題のファイル 1のアウトライン"
+              "title": "ToyLib動作要件についてのアウトライン"
             }
           },
           {
@@ -193,15 +194,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "585f93f306c9698c",
+  "active": "4603a59bf06f0429",
   "lastOpenFiles": [
-    "無題のファイル.base",
     "無題のファイル 1.base",
+    "無題のファイル.base",
+    "無題のファイル.md",
     "ToyLib_CodingStyle.md",
     "ToyKit_Actor_Lifecycle_Rules.md",
     "ToyLib-概要・開発方針.md",
     "ToyKit_Scene_GameFlow_Design.md",
-    "無題のファイル.md",
     "ToyLib動作要件について.md",
     "リファレンス/Renderer.md",
     "VCPKG環境の構築について(Windows).md",
