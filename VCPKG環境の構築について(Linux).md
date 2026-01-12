@@ -6,6 +6,7 @@ sudo apt update
 sudo apt install -y \
   build-essential \
   cmake \
+  gdb \
   git \
   pkg-config
 
@@ -21,7 +22,7 @@ sudo apt install -y \
   libpulse-dev \
   libdbus-1-dev \
   libudev-dev \
-  libgl-dev
+  libgl-dev 
 
 # SDL3のインストールに必要
 sudo apt install autoconf autoconf-archive automake libtool
